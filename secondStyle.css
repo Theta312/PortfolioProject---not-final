@@ -1,0 +1,116 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 18px;
+    color: #e7dfdd;
+}
+
+img {
+    width: 50px;
+}
+
+/* body */
+
+body {
+    background-color: #0e0b16;
+}
+
+main {
+    position: relative;
+    top: 60px;
+}
+
+/* header nav */
+
+#nav {
+    border-bottom: 3px solid #a239ca ;
+    display: block;
+    position: fixed;
+    top: 0;
+    z-index: 6;
+    width: 100%;
+    background-color: #0e0b16;
+    height: 8vh;
+}
+
+#nav nav {
+    height: 100%;
+    float: right;
+}
+
+#nav nav ul {
+    width: 800px;
+    height: 90%;
+    clear: left;
+    position: relative;
+    top: 20px;
+    text-align: center;
+}
+
+#nav li {
+    display: inline-block;
+    list-style: none;
+}
+
+#nav a {
+    text-decoration: none;
+    color: #e7dfdd;
+    border: 2px solid #a239ca;
+    padding: 12px;
+    font-size: 1.5rem;
+    margin: 10px 40px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#nav a:hover {
+    background-color: #a239ca;
+    color: #0e0b16;
+}
+
+#nav a:active {
+    position: relative;
+    top: 2px;
+    left: 1px;
+}
+
+/* footer */
+
+
+footer {
+    border-top: 3px solid #a239ca ;
+    display: block;
+    position: fixed;
+    bottom: 0;
+    z-index: 6;
+    width: 100%;
+    background-color: #0e0b16;
+    height: 10vh;
+    text-align: center;
+}
+
+
+footer ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 0 100px 0 100px;
+}
+
+.email {
+    border-radius: 50%;
+    width: 80px;
+    opacity: .9;
+    position: relative;
+    bottom: 26px;
+}
+
+.git {
+    width: 170px;
+    position: relative;
+    bottom: 12px;
+}
