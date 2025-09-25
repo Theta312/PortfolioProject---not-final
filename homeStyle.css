@@ -1,0 +1,223 @@
+
+/* general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 18px;
+    color: #e7dfdd;
+}
+
+img {
+    width: 50px;
+}
+
+/* body */
+
+body {
+    background-color: #0e0b16;
+}
+
+main {
+    position: relative;
+    top: 60px;
+}
+
+/* header nav */
+
+#nav {
+    border-bottom: 3px solid #a239ca ;
+    display: block;
+    position: fixed;
+    top: 0;
+    z-index: 6;
+    width: 100%;
+    background-color: #0e0b16;
+    height: 8vh;
+}
+
+#nav nav {
+    height: 100%;
+    float: right;
+}
+
+#nav nav ul {
+    width: 800px;
+    height: 90%;
+    clear: left;
+    position: relative;
+    top: 20px;
+    text-align: center;
+}
+
+#nav li {
+    display: inline-block;
+    list-style: none;
+}
+
+#nav a {
+    text-decoration: none;
+    color: #e7dfdd;
+    border: 2px solid #a239ca;
+    padding: 12px;
+    font-size: 1.5rem;
+    margin: 10px 40px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#nav a:hover {
+    background-color: #a239ca;
+    color: #0e0b16;
+}
+
+#nav a:active {
+    position: relative;
+    top: 2px;
+    left: 1px;
+}
+
+
+/* about me */
+
+
+
+#about-me {
+    height: 80vh;
+    width: 100%;
+    padding: 10px 10px 10px 10px;
+    position: sticky;
+    top: 200px;
+    background-color: #0e0b16;
+    z-index: -1;
+}
+
+#about-me header {
+    display: inline-block;
+    width: 30%;
+    height: 80%;
+    text-align: center;
+    position: relative;
+    top: 100px;
+}
+
+#about-me article {
+    display: inline-block;
+    width: 60%;
+    height: 700px;
+    text-align: center;
+    border: 2px solid #4717f6;
+    font-size: 1.8rem;
+    border-radius: 10px;
+    position: relative;
+    top: -95px;
+    margin-left: 100px;
+    padding: 20px;
+    box-shadow: #a239ca 0px 5px 15px;
+}
+
+#about-me article p {
+    position: relative;
+    top: 150px;
+}
+
+.main-header h1 {
+    font-size: 5.5rem;
+    font-family: Quintessential;
+}
+
+
+/*  */
+
+#experience {
+    margin-top: 140px;
+    background-color: #4717f6;
+    height: 80vh;
+    width: 100%;
+    padding: 10px;
+    z-index: 6;
+    position: relative;
+    bottom: 106px;
+    border: 2px solid #0e0b16;
+    border-radius: 10px;
+    box-shadow:  #0e0b16 0px 30px 60px -12px inset, #0e0b16 0px 18px 36px -18px inset;
+}
+
+#experience header {
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+#experience h2 {
+    font-family: Quintessential;
+    font-size: 2.5rem;
+}
+
+#experience .lack {
+    border-bottom: 2px solid #0e0b16;
+    padding-bottom: 10px;
+    margin-bottom: 40px;
+}
+
+#experience section {
+    margin-left: 10px;
+}
+
+.lack p {
+    font-size: 1.3rem;
+}
+
+#experience .main-list {
+    margin-left: 20px;
+}
+
+#experience .second-list {
+    margin-left: 10px;
+}
+
+#experience .years {
+    float: right;
+    clear: left;
+    position: relative;
+    right: 20px;
+}
+
+
+/* footer */
+
+footer {
+    border-top: 3px solid #a239ca ;
+    display: block;
+    position: fixed;
+    bottom: 0;
+    z-index: 6;
+    width: 100%;
+    background-color: #0e0b16;
+    height: 10vh;
+    text-align: center;
+}
+
+
+footer ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 0 100px 0 100px;
+}
+
+.email {
+    border-radius: 50%;
+    width: 80px;
+    opacity: .9;
+    position: relative;
+    bottom: 26px;
+}
+
+.git {
+    width: 170px;
+    position: relative;
+    bottom: 12px;
+}
