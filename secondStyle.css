@@ -22,7 +22,7 @@ body {
 
 main {
     position: relative;
-    top: 60px;
+    top: -65px;
 }
 
 /* header nav */
@@ -77,6 +77,98 @@ main {
     position: relative;
     top: 2px;
     left: 1px;
+}
+
+
+
+/* Projects */
+
+#projects {
+    background-color: #4717f6;
+    height: 85vh;
+    width: 100%;
+    padding: 10px;
+    position: sticky;
+    top: 75px;
+    border: 2px solid #0e0b16;
+    z-index: -1;
+    box-shadow: #0e0b16 0px 30px 60px -12px inset, #0e0b16 0px 18px 36px -18px inset;
+}
+
+#projects>header {
+    border-bottom: 2px solid #0e0b16;
+    height: 10vh;
+    font-family: Quintessential;
+}
+
+#projects h2 {
+    font-size: 2.7rem;
+    margin-left: 10px;
+}
+
+#projects section {
+    text-align: center;
+}
+
+#projects section div {
+    
+    display: inline-block;
+    width: 300px;
+    padding: 10px;
+    margin: 0 5px;
+    height: 40vh;
+    border-radius: 10px;
+    background-color: #0e0b16;
+    position: relative;
+    top: 120px;
+}
+
+#projects section div a {
+    color: #e7dfdd;
+    position: relative;
+    top: 40px;
+    font-size: 1.3rem;
+    text-decoration: none;
+    opacity: .7;
+}
+
+#projects section div:hover {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+/* skills */
+
+#skills {
+    height: 85vh;
+    z-index: 6;
+    background-color: #0e0b16;
+    margin-top: 120px;
+    text-align: center;
+}
+
+#skills header {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-family: Quintessential;
+}
+
+#skills header h2 {
+    font-size: 2.3rem;
+}
+
+#skills .coding {
+    border: 2px solid #4717f6;
+    border-radius: 10px;
+    width: 40vw;
+    height: 40vh;
+    position: relative;
+    left: 550px;
+}
+
+.coding form {
+    position: relative;
+    top: 70px;
+    font-size: 2rem;
 }
 
 /* footer */
